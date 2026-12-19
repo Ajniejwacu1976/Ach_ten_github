@@ -107,7 +107,7 @@ void ttb(const char*inp,const char*outp)
 	{
 		foutp.write(&(res[i]),1);
 	}
-	cout<<"Finished writing to an output fine.\n";
+	cout<<"Finished writing to an output file.\n";
 	
 	foutp.close();
 }
